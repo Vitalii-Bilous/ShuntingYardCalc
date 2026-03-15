@@ -1,0 +1,14 @@
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/bin/Debug/net10.0/Calculator
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/bin/Debug/net10.0/Calculator.deps.json
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/bin/Debug/net10.0/Calculator.runtimeconfig.json
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/bin/Debug/net10.0/Calculator.dll
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/bin/Debug/net10.0/Calculator.pdb
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/Calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfoInputs.cache
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfo.cs
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/Calculator.csproj.CoreCompileInputs.cache
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/Calculator.dll
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/refint/Calculator.dll
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/Calculator.pdb
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/Calculator.genruntimeconfig.cache
+/Users/vitalii/Downloads/Algorithms/Calculator/Calculator/obj/Debug/net10.0/ref/Calculator.dll
